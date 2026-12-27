@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tidyfiles"
+version = "0.1.0"
+description = "Organize a messy folder by file type and undo every change."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Zubin Mehta" }]
+keywords = ["cli", "files", "downloads", "organize"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Filesystems",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+# Runtime uses only the standard library. Tests use unittest.
+
+[project.scripts]
+tidyfiles = "tidyfiles.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ZubinMehta1111111/tidyfiles"
+Repository = "https://github.com/ZubinMehta1111111/tidyfiles"
+Issues = "https://github.com/ZubinMehta1111111/tidyfiles/issues"
+
+[tool.setuptools.packages.find]
+include = ["tidyfiles*"]
